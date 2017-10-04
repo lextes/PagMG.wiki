@@ -15,7 +15,7 @@ Welcome to the PagMG wiki!
 }
 ``
 ## color de los texto de los productos
-
+linea 21
 ``
 a {
 	color: #00A1CB; /* color de los textos de los productos*/
@@ -32,7 +32,7 @@ a {
 ``
 
 ## Espacio debajo de los titulares 
-
+linea 2101
 ul.side_prd_list {
 	background: none repeat scroll 0 0 #FFFFFF; /* espacio debajo de titulares*/
 	border-radius: 4px 4px 4px 4px;
