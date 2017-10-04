@@ -30,6 +30,14 @@ a {
 	font-size: 15px
 }
 ``
+## color de los textos de descuentos
+linea 1117
+``.side_prd_list .price .priceold {
+	font-size: 12px;
+	text-decoration: line-through;
+	color: #b10000;
+}
+``
 
 ## Espacio debajo de los titulares 
 linea 2101
