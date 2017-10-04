@@ -14,6 +14,22 @@ Welcome to the PagMG wiki!
 	text-transform: uppercase;
 }
 ``
+## color de los texto de los productos
+
+``
+a {
+	color: #00A1CB; /* color de los textos de los productos*/
+	text-decoration: none
+}
+``
+## Color de los textos de los menus laterales o predeterminados linea 2109
+
+``ul.side_prd_list li a.productname {
+	display: block;
+	color: #fff;
+	font-size: 15px
+}
+``
 
 ## Espacio debajo de los titulares 
 
