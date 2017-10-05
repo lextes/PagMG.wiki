@@ -39,6 +39,21 @@ linea 1117
 }
 ``
 
+## Color de los textos del menu de categorias
+linea 635
+
+``ul.categorymenu > li > a {
+	text-decoration: none;
+	display: block;
+	z-index: 6;
+	position: relative;
+	color: #FF7825 !important;
+	text-transform: uppercase;
+	font-size: 14px;
+	padding: 5px 10px 5px 5px;
+}
+``
+
 ## Espacio debajo de los titulares 
 linea 2101
 ul.side_prd_list {
