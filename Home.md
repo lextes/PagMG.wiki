@@ -71,3 +71,17 @@ linea 74
 
 ``div.thumbnails img { cursor: pointer; background-color: white; display: inline-block; border-top:5px solid #efefef }
 ``
+
+## Tamaño de texto de los productos en la pagina principal
+file:  style.css
+linea: 893
+``
+.thumbnails .prdocutname {
+	font-size: 14px;
+	text-transform: uppercase;
+	text-align: center;
+	margin: 0 0 10px 0;
+	display: block;
+	padding-right: 17px;
+}
+``
