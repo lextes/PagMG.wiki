@@ -56,10 +56,18 @@ linea 635
 
 ## Espacio debajo de los titulares 
 linea 2101
-ul.side_prd_list {
+``ul.side_prd_list {
 	background: none repeat scroll 0 0 #FFFFFF; /* espacio debajo de titulares*/
 	border-radius: 4px 4px 4px 4px;
 	padding-top: 10px;
 	padding-bottom: 10px;
 	margin: 0
 }
+``
+
+## Importante, background de las tarjetas
+archivo flexslider.css
+linea 74
+
+``div.thumbnails img { cursor: pointer; background-color: white; display: inline-block; border-top:5px solid #efefef }
+``
