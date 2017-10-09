@@ -4,7 +4,8 @@ Welcome to the PagMG wiki!
 linea 13
 archivo: style.css
 
-```body {
+```
+body {
 	
         anterior--> background-image: url(http://l.rgbimg.com/cache1yAle1/users/m/mi/micromoth/600/p7Qak3s.jpg);
 
