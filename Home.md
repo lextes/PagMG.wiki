@@ -18,7 +18,7 @@ archivo: style.css
 
 	padding: 0;
 }
-
+```
 
 ## cambiar color de titulares de promociones: style.css 
 
