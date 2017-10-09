@@ -1,5 +1,24 @@
 Welcome to the PagMG wiki!
 
+## Cambiar el fondo la pagina
+linea 13
+archivo: style.css
+
+```body {
+	
+        anterior--> background-image: url(http://l.rgbimg.com/cache1yAle1/users/m/mi/micromoth/600/p7Qak3s.jpg);
+
+        background-color: #ffffff;
+
+	color: #333;
+
+        font-size: 13px;
+
+	margin: 0;
+
+	padding: 0;
+}
+
 
 ## cambiar color de titulares de promociones: style.css 
 
